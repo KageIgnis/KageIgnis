@@ -1,30 +1,34 @@
 # 🔴 KAGE IGNIS
 
-<h3 align="center">DIGITAL CREATOR · TECHNOLOGY · CREATIVITY</h3>
+\<h3 align="center">DIGITAL CREATOR · TECHNOLOGY · CREATIVITY\</h3>
 
-<p align="center">
-  <img src="https://vercel.app" alt="Kage Ignis Banner" width="100%" />
-</p>
+\<!-- FUTURE BANNER
+\<p align="center">
+&#x20; \<img src="assets/kage-ignis-banner.png" alt="Kage Ignis Banner" width="100%">
+\</p>
+\-->
 
-<p align="center">
-  <img src="https://shields.io" alt="Kage Ignis">
-  <img src="https://shields.io" alt="Always Creating">
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/IDENTITY-KAGE%20IGNIS-8B0000?style=for-the-badge&labelColor=080808](https://img.shields.io/badge/IDENTITY-KAGE%20IGNIS-8B0000?style=for-the-badge\&labelColor=080808)" alt="Kage Ignis">
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-ALWAYS%20CREATING-8B0000?style=for-the-badge&labelColor=080808](https://img.shields.io/badge/STATUS-ALWAYS%20CREATING-8B0000?style=for-the-badge\&labelColor=080808)" alt="Always Creating">
+\</p>
 
-<p align="center">
-  <i>"Create without limits. Learn without boundaries. Build beyond expectations."</i>
-</p>
+\<p align="center">
+&#x20; \<i>"Create without limits. Learn without boundaries. Build beyond expectations."\</i>
+\</p>
 
-<p align="center">
-  <a href="#-english-version">English</a> •
-  <a href="#-versión-en-español">Español</a> •
-  <a href="#-github-analytics">GitHub Analytics</a>
-</p>
+\<p align="center">
+&#x20; \<a href="#english-version">🇺🇸 English\</a> •
+&#x20; \<a href="#version-en-espanol">🇨🇴 Español\</a> •
+&#x20; \<a href="#github-analytics">📊 Analytics\</a>
+\</p>
 
 ---
 
-<details open>
-<summary><b>🇺🇸 ENGLISH VERSION</b></summary>
+\<a id="english-version">\</a>
+
+\<details open>
+\<summary>\<b>🇺🇸 ENGLISH VERSION\</b>\</summary>
 
 ## 🩸 WHO IS KAGE IGNIS?
 
@@ -52,42 +56,32 @@ I don't believe creativity should be limited to a single discipline. I believe i
 
 **Languages & Development**
 
-<p>
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="PowerShell" />
-  <img src="https://shields.io" alt="Bash" />
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="JavaScript" />
-</p>
+
+
+\
+
 
 **Operating Systems**
 
-<p>
-  <img src="https://shields.io" alt="Windows 11" />
-  <img src="https://shields.io" alt="Linux Mint" />
-  <img src="https://shields.io" alt="Kali Linux" />
-</p>
+
+\
+
 
 **Tools**
 
-<p>
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="GitHub" />
-  <img src="https://shields.io" alt="VS Code" />
-  <img src="https://shields.io" alt="Blender" />
-</p>
+\
+
 
 ## 🚀 PROJECTS
 
 > Ideas become projects. Projects become experience.
 
-| Project                  | Description                                                                     | Status         |
-| :----------------------- | :------------------------------------------------------------------------------ | :------------- |
-| **ULTRA PRO IT TOOLKIT** | Personal IT support toolkit for diagnostics, monitoring and system maintenance. | In development |
-| **Kage Ignis**           | Personal digital identity and creative ecosystem.                               | Evolving       |
-
-*More public projects coming soon.*
+| Project                                                   | Description                                                                     | Status         |
+| :-------------------------------------------------------- | :------------------------------------------------------------------------------ | :------------- |
+| [My Portfolio](https://github.com/KageIgnis/My-portfolio) | Personal portfolio and web development project.                                 | Public         |
+| [Coffee Shop](https://github.com/KageIgnis/Coffee-Shop)   | Frontend website experimentation.                                               | Public         |
+| [Clock](https://github.com/KageIgnis/Clock)               | Web-based clock project.                                                        | Public         |
+| **ULTRA PRO IT TOOLKIT**                                  | Personal IT support toolkit for diagnostics, monitoring and system maintenance. | In development |
 
 ## 🎯 CURRENT FOCUS
 
@@ -100,19 +94,20 @@ I don't believe creativity should be limited to a single discipline. I believe i
 
 ## 📡 CONNECT
 
-- **GitHub:** [@KageIgnis](https://github.com)
+- **GitHub:** [@KageIgnis](https://github.com/KageIgnis)
 - **Brand:** Kage Ignis
-- **Email:** YOUR_EMAIL
 - **LinkedIn:** Coming soon
 - **Instagram:** Coming soon
 - **YouTube:** Coming soon
 
-</details>
+\</details>
 
 ---
 
-<details>
-<summary><b>🇨🇴 VERSIÓN EN ESPAÑOL</b></summary>
+\<a id="version-en-espanol">\</a>
+
+\<details>
+\<summary>\<b>🇨🇴 VERSIÓN EN ESPAÑOL\</b>\</summary>
 
 ## 🩸 ¿QUIÉN ES KAGE IGNIS?
 
@@ -140,42 +135,32 @@ No creo que la creatividad deba limitarse a una sola disciplina. Creo en conecta
 
 **Lenguajes y desarrollo**
 
-<p>
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="PowerShell" />
-  <img src="https://shields.io" alt="Bash" />
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="JavaScript" />
-</p>
+
+
+\
+
 
 **Sistemas operativos**
 
-<p>
-  <img src="https://shields.io" alt="Windows 11" />
-  <img src="https://shields.io" alt="Linux Mint" />
-  <img src="https://shields.io" alt="Kali Linux" />
-</p>
+
+\
+
 
 **Herramientas**
 
-<p>
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="GitHub" />
-  <img src="https://shields.io" alt="VS Code" />
-  <img src="https://shields.io" alt="Blender" />
-</p>
+\
+
 
 ## 🚀 PROYECTOS
 
 > Las ideas se convierten en proyectos. Los proyectos se convierten en experiencia.
 
-| Proyecto                 | Descripción                                                                                  | Estado        |
-| :----------------------- | :------------------------------------------------------------------------------------------- | :------------ |
-| **ULTRA PRO IT TOOLKIT** | Kit personal de soporte informático para diagnóstico, monitoreo y mantenimiento de sistemas. | En desarrollo |
-| **Kage Ignis**           | Identidad digital y ecosistema creativo personal.                                            | En evolución  |
-
-*Próximamente, más proyectos públicos.*
+| Proyecto                                                  | Descripción                                                                      | Estado        |
+| :-------------------------------------------------------- | :------------------------------------------------------------------------------- | :------------ |
+| [My Portfolio](https://github.com/KageIgnis/My-portfolio) | Portafolio personal y proyecto de desarrollo web.                                | Público       |
+| [Coffee Shop](https://github.com/KageIgnis/Coffee-Shop)   | Experimentación con desarrollo frontend.                                         | Público       |
+| [Clock](https://github.com/KageIgnis/Clock)               | Proyecto de reloj web.                                                           | Público       |
+| **ULTRA PRO IT TOOLKIT**                                  | Kit personal de soporte informático para diagnóstico, monitoreo y mantenimiento. | En desarrollo |
 
 ## 🎯 ENFOQUE ACTUAL
 
@@ -188,11 +173,24 @@ No creo que la creatividad deba limitarse a una sola disciplina. Creo en conecta
 
 ## 📡 CONECTA
 
-- **GitHub:** [@KageIgnis](https://github.com)
+- **GitHub:** [@KageIgnis](https://github.com/KageIgnis)
 - **Marca:** Kage Ignis
-- **Correo:** YOUR_EMAIL
 - **LinkedIn:** Próximamente
 - **Instagram:** Próximamente
 - **YouTube:** Próximamente
 
-</details>
+\</details>
+
+---
+
+## 📊 GITHUB ANALYTICS
+
+\<p align="center">   \<img src="[https://github-stats-extended.vercel.app/api?username=KageIgnis&show_icons=true&hide_border=true&bg_color=080808&title_color=E53935&icon_color=E53935&text_color=FFFFFF&include_all_commits=true](https://github-stats-extended.vercel.app/api?username=KageIgnis\&show_icons=true\&hide_border=true\&bg_color=080808\&title_color=E53935\&icon_color=E53935\&text_color=FFFFFF\&include_all_commits=true)" alt="Kage Ignis GitHub Statistics" /> \</p>
+
+\<p align="center">   \<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=KageIgnis&layout=compact&hide_border=true&bg_color=080808&title_color=E53935&text_color=FFFFFF&langs_count=8](https://github-stats-extended.vercel.app/api/top-langs/?username=KageIgnis\&layout=compact\&hide_border=true\&bg_color=080808\&title_color=E53935\&text_color=FFFFFF\&langs_count=8)" alt="Kage Ignis Most Used Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=KageIgnis&theme=dark&hide_border=true&background=080808&ring=E53935&fire=E53935&currStreakLabel=E53935](https://streak-stats.demolab.com/?user=KageIgnis\&theme=dark\&hide_border=true\&background=080808\&ring=E53935\&fire=E53935\&currStreakLabel=E53935)" alt="Kage Ignis GitHub Contribution Streak" /> \</p>
+
+---
+
+\<p align="center">   \<b>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\</b>   \<br/>   \<b>🔴 K A G E \&nbsp; I G N I S\</b>   \<br/>   \<i>CREATE. EXPERIMENT. EVOLVE.\</i>   \<br/>   \<sub>Independent by nature. Limitless by design.\</sub> \</p>
