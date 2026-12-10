@@ -1,42 +1,54 @@
 # 🔴 KAGE IGNIS
 
-### `ALTHER DALLAR` · Developer · IT Enthusiast · Independent Builder
+\<h3 align="center">DIGITAL CREATOR · TECHNOLOGY · CREATIVITY\</h3>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-8B0000?style=for-the-badge&labelColor=0A0A0A](https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-8B0000?style=for-the-badge\&labelColor=0A0A0A)" />   \<img src="[https://img.shields.io/badge/MINDSET-CREATE%20%7C%20BREAK%20%7C%20IMPROVE-8B0000?style=for-the-badge&labelColor=0A0A0A](https://img.shields.io/badge/MINDSET-CREATE%20%7C%20BREAK%20%7C%20IMPROVE-8B0000?style=for-the-badge\&labelColor=0A0A0A)" /> \</p>
+\<p align="center">
+&#x20; \<img src="./assets/kage-ignis-banner.png" alt="Kage Ignis Banner" width="100%">
+\</p>
 
-\<p align="center">   \<i>"Not here to follow the system. Here to understand it, improve it, and build something of my own."\</i> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/IDENTITY-KAGE%20IGNIS-8B0000?style=for-the-badge&labelColor=080808](https://img.shields.io/badge/IDENTITY-KAGE%20IGNIS-8B0000?style=for-the-badge\&labelColor=080808)" alt="Kage Ignis">
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-ALWAYS%20CREATING-8B0000?style=for-the-badge&labelColor=080808](https://img.shields.io/badge/STATUS-ALWAYS%20CREATING-8B0000?style=for-the-badge\&labelColor=080808)" alt="Always Creating">
+\</p>
+
+\<p align="center">
+&#x20; \<i>"Create without limits. Learn without boundaries. Build beyond expectations."\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="#-english-version">English\</a> •
+&#x20; \<a href="#-versión-en-español">Español\</a> •
+&#x20; \<a href="#-github-analytics">GitHub Analytics\</a>
+\</p>
 
 ---
 
-\<details open> \<summary>\<b>🇺🇸 ENGLISH\</b>\</summary>
+\<details open>
+\<summary>\<b>🇺🇸 ENGLISH VERSION\</b>\</summary>
 
-## 🩸 WHO AM I?
+## 🩸 WHO IS KAGE IGNIS?
 
-I'm **Alther Dallar**, the creator behind **Kage Ignis**.
+I'm **Alther Dallar**, the creator behind **Kage Ignis** — an independent digital identity built around technology, creativity, experimentation, and continuous evolution.
 
-I'm a technology enthusiast and independent developer interested in building practical solutions, exploring systems, automating workflows, and understanding how technology works beneath the surface.
+I'm passionate about exploring the digital world from different perspectives: developing software, understanding systems, automating processes, experimenting with creative technologies, and transforming ideas into practical solutions.
 
-My interests go beyond writing code. I enjoy experimenting, troubleshooting, optimizing, and turning ideas into functional projects.
+I don't believe creativity should be limited to a single discipline. I believe in connecting different fields, learning through experimentation, and building things with purpose.
 
-I believe in learning by building, questioning conventional approaches, and constantly improving my technical abilities.
+**Kage Ignis is more than a username. It's a mindset.**
 
-**My philosophy:**
+## ⚡ AREAS OF INTEREST
 
-- Build with purpose.
-- Understand before automating.
-- Experiment without fear of failure.
-- Turn knowledge into practical solutions.
+| Field                    | Focus                                                     |
+| :----------------------- | :-------------------------------------------------------- |
+| 💻 Software Development  | Programming, applications and digital solutions           |
+| ⚙️ IT & Systems          | Troubleshooting, infrastructure and system administration |
+| 🔥 Automation            | Scripts, utilities and workflow optimization              |
+| 🛡️ Cybersecurity        | Digital security and ethical hacking                      |
+| 🎮 Digital Entertainment | Game development and interactive experiences              |
+| 🎨 Creative Technology   | 3D experimentation, design and visual identity            |
+| 🌐 Digital Content       | Speedcoding, web projects and creative processes          |
 
-## ⚙️ AREAS OF INTEREST
-
-- **Software Development:** Applications, programming and problem-solving.
-- **IT & Systems:** System administration, troubleshooting and infrastructure.
-- **Automation:** Tools and scripts designed to simplify repetitive tasks.
-- **Cybersecurity:** Ethical hacking, digital security and system exploration.
-- **Web Development:** Interactive experiences and digital solutions.
-- **Creative Technology:** Game development and 3D experimentation.
-
-## 🛠️ TECHNOLOGY STACK
+## 🛠️ TECHNOLOGIES & TOOLS
 
 **Languages & Development**
 
@@ -45,96 +57,138 @@ I believe in learning by building, questioning conventional approaches, and cons
 \
 
 
-**Environments & Tools**
+**Operating Systems**
 
 
 \
 
 
-## 🔥 CURRENT OPERATIONS
+**Tools**
 
-Currently exploring and developing projects involving:
+\
 
-- Cross-platform IT utilities.
-- System monitoring and diagnostics.
-- Automation and scripting.
-- Infrastructure and operating systems.
-- Web-based solutions.
 
-## 💻 FEATURED PROJECTS
+## 🚀 PROJECTS
 
-| Project                  | Description                                         | Status         |
-| :----------------------- | :-------------------------------------------------- | :------------- |
-| **ULTRA PRO IT TOOLKIT** | Personal IT support and system diagnostics toolkit. | In development |
-| **[PROJECT 02]**         | [Project description]                               | [Status]       |
-| **[PROJECT 03]**         | [Project description]                               | [Status]       |
+> Ideas become projects. Projects become experience.
 
-## 🧠 BEYOND THE CODE
+| Project                  | Description                                                                     | Status         |
+| :----------------------- | :------------------------------------------------------------------------------ | :------------- |
+| **ULTRA PRO IT TOOLKIT** | Personal IT support toolkit for diagnostics, monitoring and system maintenance. | In development |
+| **Kage Ignis**           | Personal digital identity and creative ecosystem.                               | Evolving       |
 
-Technology is only one part of the equation.
+*More public projects coming soon.*
 
-I'm also interested in:
+## 🎯 CURRENT FOCUS
 
-- Video games and interactive experiences.
-- Creative design and visual identity.
-- Learning languages and exploring different cultures.
-- Building independent projects and collaborating with other creators.
+- Building practical software and IT utilities.
+- Exploring Linux environments and system administration.
+- Developing automation tools and scripts.
+- Improving web development skills.
+- Creating digital content through speedcoding and project demonstrations.
+- Building an independent digital presence.
 
 ## 📡 CONNECT
 
-- **GitHub:** You're already here.
+- **GitHub:** [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
 - **Brand:** Kage Ignis
-- **Email:** [YOUR PROFESSIONAL EMAIL]
-- **LinkedIn:** [YOUR LINKEDIN]
+- **Email:** YOUR_EMAIL
+- **LinkedIn:** Coming soon
+- **Instagram:** Coming soon
+- **YouTube:** Coming soon
 
 \</details>
 
 ---
 
 \<details>
-\<summary>\<b>🇪🇸 ESPAÑOL\</b>\</summary>
+\<summary>\<b>🇨🇴 VERSIÓN EN ESPAÑOL\</b>\</summary>
 
-## 🩸 ¿QUIÉN SOY?
+## 🩸 ¿QUIÉN ES KAGE IGNIS?
 
-Soy **Alther Dallar**, creador de **Kage Ignis**.
+Soy **Alther Dallar**, creador de **Kage Ignis**, una identidad digital independiente construida alrededor de la tecnología, la creatividad, la experimentación y la evolución constante.
 
-Soy un entusiasta de la tecnología y desarrollador independiente interesado en construir soluciones prácticas, explorar sistemas, automatizar procesos y comprender cómo funciona la tecnología desde sus fundamentos.
+Me apasiona explorar el mundo digital desde diferentes perspectivas: desarrollar software, comprender sistemas, automatizar procesos, experimentar con tecnologías creativas y convertir ideas en soluciones prácticas.
 
-Mis intereses van más allá de escribir código. Me gusta experimentar, solucionar problemas, optimizar procesos y convertir ideas en proyectos funcionales.
+No creo que la creatividad deba limitarse a una sola disciplina. Creo en conectar diferentes campos, aprender experimentando y construir cosas con propósito.
 
-Creo en aprender construyendo, cuestionar los métodos convencionales y mejorar constantemente mis capacidades técnicas.
+**Kage Ignis es más que un nombre de usuario. Es una mentalidad.**
 
-**Mi filosofía:**
+## ⚡ ÁREAS DE INTERÉS
 
-- Construir con propósito.
-- Comprender antes de automatizar.
-- Experimentar sin miedo a equivocarme.
-- Convertir el conocimiento en soluciones prácticas.
+| Campo                      | Enfoque                                           |
+| :------------------------- | :------------------------------------------------ |
+| 💻 Desarrollo de software  | Programación, aplicaciones y soluciones digitales |
+| ⚙️ TI y sistemas           | Diagnóstico, infraestructura y administración     |
+| 🔥 Automatización          | Scripts, utilidades y optimización de procesos    |
+| 🛡️ Ciberseguridad         | Seguridad digital y hacking ético                 |
+| 🎮 Entretenimiento digital | Videojuegos y experiencias interactivas           |
+| 🎨 Tecnología creativa     | Experimentación 3D, diseño e identidad visual     |
+| 🌐 Creación de contenido   | Speedcoding, proyectos web y procesos creativos   |
 
-## ⚙️ ÁREAS DE INTERÉS
+## 🛠️ TECNOLOGÍAS Y HERRAMIENTAS
 
-- **Desarrollo de software:** aplicaciones, programación y resolución de problemas.
-- **TI y sistemas:** administración, diagnóstico e infraestructura.
-- **Automatización:** herramientas y scripts para simplificar procesos.
-- **Ciberseguridad:** hacking ético y seguridad digital.
-- **Desarrollo web:** experiencias interactivas y soluciones digitales.
-- **Tecnología creativa:** videojuegos y experimentación 3D.
+**Lenguajes y desarrollo**
 
-## 🔥 PROYECTOS EN DESARROLLO
 
-Actualmente exploro proyectos relacionados con utilidades multiplataforma, diagnóstico de sistemas, automatización, infraestructura y soluciones digitales.
+
+\
+
+
+**Sistemas operativos**
+
+
+\
+
+
+**Herramientas**
+
+\
+
+
+## 🚀 PROYECTOS
+
+> Las ideas se convierten en proyectos. Los proyectos se convierten en experiencia.
+
+| Proyecto                 | Descripción                                                                                  | Estado        |
+| :----------------------- | :------------------------------------------------------------------------------------------- | :------------ |
+| **ULTRA PRO IT TOOLKIT** | Kit personal de soporte informático para diagnóstico, monitoreo y mantenimiento de sistemas. | En desarrollo |
+| **Kage Ignis**           | Identidad digital y ecosistema creativo personal.                                            | En evolución  |
+
+*Próximamente, más proyectos públicos.*
+
+## 🎯 ENFOQUE ACTUAL
+
+- Construcción de software y utilidades informáticas.
+- Exploración de Linux y administración de sistemas.
+- Desarrollo de herramientas de automatización.
+- Mejora continua en desarrollo web.
+- Creación de contenido digital mediante speedcoding y demostraciones de proyectos.
+- Construcción de una presencia digital independiente.
 
 ## 📡 CONECTA
 
+- **GitHub:** [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
 - **Marca:** Kage Ignis
-- **Correo:** [TU CORREO PROFESIONAL]
-- **LinkedIn:** [TU PERFIL]
+- **Correo:** YOUR_EMAIL
+- **LinkedIn:** Próximamente
+- **Instagram:** Próximamente
+- **YouTube:** Próximamente
 
 \</details>
 
 ---
 
+## 📊 GITHUB ANALYTICS
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=080808&title_color=E53935&icon_color=E53935&text_color=FFFFFF&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&hide_border=true\&bg_color=080808\&title_color=E53935\&icon_color=E53935\&text_color=FFFFFF\&include_all_commits=true)" alt="GitHub Statistics" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=080808&title_color=E53935&text_color=FFFFFF&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&hide_border=true\&bg_color=080808\&title_color=E53935\&text_color=FFFFFF\&langs_count=8)" alt="Most Used Languages" /> \</p>
+
 \<p align="center">
-&#x20; \<b>「 KAGE IGNIS 」\</b>\<br/>
-&#x20; \<i>Build. Experiment. Evolve.\</i>
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=080808&ring=E53935&fire=E53935&currStreakLabel=E53935](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME\&theme=dark\&hide_border=true\&background=080808\&ring=E53935\&fire=E53935\&currStreakLabel=E53935)" alt="GitHub Contribution Streak" />
 \</p>
+
+---
+
+\<p align="center">   \<b>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\</b>   \<br/>   \<b>🔴 K A G E \&nbsp; I G N I S\</b>   \<br/>   \<i>CREATE. EXPERIMENT. EVOLVE.\</i>   \<br/>   \<sub>Independent by nature. Limitless by design.\</sub> \</p>
