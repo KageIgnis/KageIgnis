@@ -1,89 +1,140 @@
-# 🌍 Welcome to My GitHub Profile! / ¡Bienvenido a Mi Perfil de GitHub! 🌍
+# 🔴 KAGE IGNIS
 
-<details>
-  <summary>🇺🇸 English</summary>
+### `ALTHER DALLAR` · Developer · IT Enthusiast · Independent Builder
 
-## 👤 About Me
-I’m **Alther Dallar**, aka **4PDB**, a **frontend and game developer** with over **two years of experience** in developing and optimizing code for **websites and video games**. I’m also a **beginner 3D modeler** and an **ethical hacking apprentice**, constantly improving my skills.  
+\<p align="center">   \<img src="[https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-8B0000?style=for-the-badge&labelColor=0A0A0A](https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-8B0000?style=for-the-badge\&labelColor=0A0A0A)" />   \<img src="[https://img.shields.io/badge/MINDSET-CREATE%20%7C%20BREAK%20%7C%20IMPROVE-8B0000?style=for-the-badge&labelColor=0A0A0A](https://img.shields.io/badge/MINDSET-CREATE%20%7C%20BREAK%20%7C%20IMPROVE-8B0000?style=for-the-badge\&labelColor=0A0A0A)" /> \</p>
 
-I have a **fast learning ability and an unconventional approach** to problem-solving, aiming to bring **flexibility and innovation** to my designs and programs. My work ranges from **simple static web designs** to **automation scripts for Linux, Windows, and Mac**.  
+\<p align="center">   \<i>"Not here to follow the system. Here to understand it, improve it, and build something of my own."\</i> \</p>
 
-I speak **English (B1)** and am currently learning **Japanese and Russian**.
+---
 
-## 🌱 Currently Learning
-- **Ethical Hacking & Cybersecurity**
-- **Advanced JavaScript & Frontend Development**
-- **3D Modeling & Game Design**
-- **Japanese & Russian**
+\<details open> \<summary>\<b>🇺🇸 ENGLISH\</b>\</summary>
 
-## 💻 Projects
-Here are some of my notable projects:
-- **[Project Name 1](link-to-project)**: A brief description of what this project does.
-- **[Project Name 2](link-to-project)**: A brief description of what this project does.
-- **[Project Name 3](link-to-project)**: A brief description of what this project does.
+## 🩸 WHO AM I?
 
-## 📩 Get in Touch
-Feel free to reach out:
-- **Email**: [your-email@example.com]
-- **Twitter**: [@yourusername](https://twitter.com/yourusername)
-- **LinkedIn**: [Your LinkedIn Profile](https://www.linkedin.com/in/yourprofile)
+I'm **Alther Dallar**, the creator behind **Kage Ignis**.
 
-## 🛠️ Technologies & Tools
-- **Languages**: JavaScript, Python
-- **Frameworks**: React, Node.js
-- **Tools**: Git, Docker, Linux
+I'm a technology enthusiast and independent developer interested in building practical solutions, exploring systems, automating workflows, and understanding how technology works beneath the surface.
 
-## 🎉 Fun Facts
-- I have a deep interest in cybersecurity and ethical hacking.
-- I’m fascinated by the intersection of technology and art in game development.
+My interests go beyond writing code. I enjoy experimenting, troubleshooting, optimizing, and turning ideas into functional projects.
 
-Thank you for visiting my profile! Let’s connect and collaborate! 🌟
+I believe in learning by building, questioning conventional approaches, and constantly improving my technical abilities.
 
-</details>
+**My philosophy:**
 
-<details>
-  <summary>🇪🇸 Español</summary>
+- Build with purpose.
+- Understand before automating.
+- Experiment without fear of failure.
+- Turn knowledge into practical solutions.
 
-## 👤 Acerca de Mí 💡
-Soy **Alther Dallar**, conocido como **4PDB** 🎮💻, un **desarrollador frontend y de videojuegos** con experiencia en **desarrollo web, diseño de juegos y ciberseguridad**. También soy un **modelador 3D principiante** 🎨 y un **entusiasta del hacking ético** 🛡️, siempre en busca de nuevos aprendizajes.
+## ⚙️ AREAS OF INTEREST
 
-Tengo una **rápida capacidad de aprendizaje 🚀 y un enfoque poco convencional** para resolver problemas, con el objetivo de aportar **flexibilidad e innovación** 🔥 a mis proyectos. Mi trabajo abarca desde **aplicaciones web interactivas** 🖥️ hasta **scripts de automatización para múltiples plataformas** ⚙️.
+- **Software Development:** Applications, programming and problem-solving.
+- **IT & Systems:** System administration, troubleshooting and infrastructure.
+- **Automation:** Tools and scripts designed to simplify repetitive tasks.
+- **Cybersecurity:** Ethical hacking, digital security and system exploration.
+- **Web Development:** Interactive experiences and digital solutions.
+- **Creative Technology:** Game development and 3D experimentation.
 
-Hablo **inglés (B1) 🇬🇧** y actualmente estoy aprendiendo **japonés 🇯🇵 y ruso 🇷🇺**.
+## 🛠️ TECHNOLOGY STACK
 
-## 🌱 Actualmente Aprendiendo 📚
-- **Ciberseguridad y Hacking Ético 🛡️**
-- **JavaScript Avanzado y Optimización Web ⚡**
-- **Modelado 3D y Diseño de Videojuegos 🎮**
-- **Japonés y Ruso 🌍**
+**Languages & Development**
 
-## 💻 Proyectos 🚀
-Estos son algunos de mis proyectos destacados:
-- **[Proyecto Alpha](link-to-project) 🔗**: Una aplicación web dinámica centrada en el rendimiento y la experiencia de usuario.
-- **[Prototipo de Juego X](link-to-project) 🎮**: Un prototipo que mezcla narrativa con jugabilidad interactiva.
-- **[Script de Automatización Y](link-to-project) ⚙️**: Una herramienta de automatización multiplataforma para mejorar la eficiencia del flujo de trabajo.
 
-## 📝 Publicaciones del Blog ✍️
-Me gusta compartir ideas y experiencias. Echa un vistazo a algunas de mis publicaciones en el blog:
-- **[El Futuro del Desarrollo Web](link-to-post) 📖**
-- **[Diseño de Juegos: Balanceo de Mecánicas](link-to-post) 📖**
-- **[Consejos de Ciberseguridad para Desarrolladores](link-to-post) 📖**
 
-## 📩 Contáctame 📬
-No dudes en contactarme:
-- **Correo**: [your-email@example.com] 📧
-- **Twitter**: [@yourusername](https://twitter.com/yourusername) 🐦
-- **LinkedIn**: [Tu Perfil de LinkedIn](https://www.linkedin.com/in/yourprofile) 🔗
+\
 
-## 🛠️ Tecnologías y Herramientas 🔧
-- **Lenguajes**: JavaScript, Python, C++, TypeScript 🐍
-- **Frameworks y Librerías**: React, Node.js, Three.js, Next.js ⚛️
-- **Herramientas y Plataformas**: Git, Docker, Linux, Blender, Figma 🖥️
 
-## 🎉 Datos Curiosos 😎
-- Tengo un gran interés en la ciberseguridad y el hacking ético 🕵️‍♂️.
-- Me apasiona la fusión de la tecnología y la creatividad en el desarrollo de videojuegos 🎨🎮.
+**Environments & Tools**
 
-¡Gracias por visitar mi perfil! ¡Conectemos y colaboremos! 🌟✨
 
-</details>
+\
+
+
+## 🔥 CURRENT OPERATIONS
+
+Currently exploring and developing projects involving:
+
+- Cross-platform IT utilities.
+- System monitoring and diagnostics.
+- Automation and scripting.
+- Infrastructure and operating systems.
+- Web-based solutions.
+
+## 💻 FEATURED PROJECTS
+
+| Project                  | Description                                         | Status         |
+| :----------------------- | :-------------------------------------------------- | :------------- |
+| **ULTRA PRO IT TOOLKIT** | Personal IT support and system diagnostics toolkit. | In development |
+| **[PROJECT 02]**         | [Project description]                               | [Status]       |
+| **[PROJECT 03]**         | [Project description]                               | [Status]       |
+
+## 🧠 BEYOND THE CODE
+
+Technology is only one part of the equation.
+
+I'm also interested in:
+
+- Video games and interactive experiences.
+- Creative design and visual identity.
+- Learning languages and exploring different cultures.
+- Building independent projects and collaborating with other creators.
+
+## 📡 CONNECT
+
+- **GitHub:** You're already here.
+- **Brand:** Kage Ignis
+- **Email:** [YOUR PROFESSIONAL EMAIL]
+- **LinkedIn:** [YOUR LINKEDIN]
+
+\</details>
+
+---
+
+\<details>
+\<summary>\<b>🇪🇸 ESPAÑOL\</b>\</summary>
+
+## 🩸 ¿QUIÉN SOY?
+
+Soy **Alther Dallar**, creador de **Kage Ignis**.
+
+Soy un entusiasta de la tecnología y desarrollador independiente interesado en construir soluciones prácticas, explorar sistemas, automatizar procesos y comprender cómo funciona la tecnología desde sus fundamentos.
+
+Mis intereses van más allá de escribir código. Me gusta experimentar, solucionar problemas, optimizar procesos y convertir ideas en proyectos funcionales.
+
+Creo en aprender construyendo, cuestionar los métodos convencionales y mejorar constantemente mis capacidades técnicas.
+
+**Mi filosofía:**
+
+- Construir con propósito.
+- Comprender antes de automatizar.
+- Experimentar sin miedo a equivocarme.
+- Convertir el conocimiento en soluciones prácticas.
+
+## ⚙️ ÁREAS DE INTERÉS
+
+- **Desarrollo de software:** aplicaciones, programación y resolución de problemas.
+- **TI y sistemas:** administración, diagnóstico e infraestructura.
+- **Automatización:** herramientas y scripts para simplificar procesos.
+- **Ciberseguridad:** hacking ético y seguridad digital.
+- **Desarrollo web:** experiencias interactivas y soluciones digitales.
+- **Tecnología creativa:** videojuegos y experimentación 3D.
+
+## 🔥 PROYECTOS EN DESARROLLO
+
+Actualmente exploro proyectos relacionados con utilidades multiplataforma, diagnóstico de sistemas, automatización, infraestructura y soluciones digitales.
+
+## 📡 CONECTA
+
+- **Marca:** Kage Ignis
+- **Correo:** [TU CORREO PROFESIONAL]
+- **LinkedIn:** [TU PERFIL]
+
+\</details>
+
+---
+
+\<p align="center">
+&#x20; \<b>「 KAGE IGNIS 」\</b>\<br/>
+&#x20; \<i>Build. Experiment. Evolve.\</i>
+\</p>
